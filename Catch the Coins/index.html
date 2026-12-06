@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Movement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Catch the Coin</h1>
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+    <div class="controls">
+        <button id="startBtn" type="button">Start Game</button>
+        <button id="restartBtn" type="button">Restart</button>
+    </div>
+    <audio id="coinSound" src="./Assets/pickupCoin.wav" preload="auto"></audio>
+    <audio id="winSound" src="./Assets/Win.wav" preload="auto"></audio>
+    <audio id="loseSound" src="./Assets/Failure.wav" preload="auto"></audio>
+    <script src="game.js"></script>
+</body>
+</html>
